@@ -1,5 +1,4 @@
 """Intégration : le tirage pondéré branché sur le solveur de la Partie 1."""
-import json
 import os
 import random
 import sys

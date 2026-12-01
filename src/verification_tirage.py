@@ -50,8 +50,10 @@ def verifier(tirages: int, graine: int, T: float, style: Style) -> bool:
     obs = Counter(choisir(candidats, dens, T, rng) for _ in range(tirages))
 
     print(style("1", f"\nTirage pondéré — {d['nom']}, densités brutes, T = {T}"))
-    print(style("2", f"{tirages:,} tirages · graine {graine} · tolérance ±{SIGMAS:g} σ\n").replace(",", " "))
-    print(f"  {'objet':<6}{'densité':>9}{'théorie':>10}{'observé':>10}{'écart':>9}   répartition")
+    detail = f"{tirages:,} tirages · graine {graine} · tolérance ±{SIGMAS:g} σ\n"
+    print(style("2", detail.replace(",", " ")))
+    entete = f"  {'objet':<6}{'densité':>9}{'théorie':>10}{'observé':>10}{'écart':>9}"
+    print(entete + "   répartition")
     ok = True
     for j in candidats:
         p, f = theorie[j], obs[j] / tirages
