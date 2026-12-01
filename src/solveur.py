@@ -2,6 +2,8 @@
 import json
 import random
 
+from tirage import choisir as tirer
+
 
 def charger_instance(chemin):
     """Lit un fichier JSON d'instance et retourne le dictionnaire."""
@@ -24,12 +26,8 @@ def valider(objets, K, V, indices):
 
 def choisir(candidats, scores, T, rng):
     """Choisit un indice parmi `candidats` avec UN SEUL tirage rng.random().
-    scores=None -> tirage uniforme.
-    Glouton (T=0) et softmax (T>0) : à ajouter par la personne 2."""
-    if scores is None:
-        u = rng.random()
-        return candidats[int(u * len(candidats))]
-    raise NotImplementedError("glouton / softmax : à implémenter (Partie 2)")
+    scores=None -> uniforme ; T=0 -> glouton ; T>0 -> softmax (voir tirage.py)."""
+    return tirer(candidats, scores, T, rng)
 
 
 def tentative(objets, K, V, scores, T, rng):
