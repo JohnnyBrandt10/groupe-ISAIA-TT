@@ -2,7 +2,10 @@
 import json
 import random
 
-from tirage import choisir as tirer
+try:                                    # lancé comme `python src/solveur.py` ou depuis les tests
+    from tirage import choisir as tirer
+except ModuleNotFoundError:             # lancé comme `python -m src.experiences` (depuis la racine)
+    from src.tirage import choisir as tirer
 
 
 def charger_instance(chemin):
