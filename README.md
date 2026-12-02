@@ -1,4 +1,4 @@
-# groupe-ISAIA-TT# Sac à dos 0-1 : recherche aléatoire et tirage pondéré
+# Sac à dos 0-1 : recherche aléatoire et tirage pondéré
 
 Hackathon d'algorithmique avancée, ISPM M1.
 Groupe : Johnny, Ny Hasina, Tody Fitiavana, Tiavina, Mizah.
@@ -139,4 +139,11 @@ Sur compromis_10, le softmax à T = 0,15 atteint 55,89 % de succès (503/900), c
 
 La partie réutilisable est le softmax à température avec tirage par probabilités cumulées (un seul u) : c'est exactement l'échantillonnage du prochain token. Les scores ne viendraient plus de formules faites à la main (valeur, densité) mais des logits produits par le réseau de neurones à partir du contexte.
 
+## 11. Transparence sur l'usage de l'IA
+
+Le journal complet est dans [`AI_LOG.md`](AI_LOG.md). Résumé :
+
+| Membre | Outil | Usage |
+|---|---|---|
+| Mizah | Claude (Anthropic) | Explication de l'énoncé, aide pour `courbe.py`, Git et première version du README |
 
