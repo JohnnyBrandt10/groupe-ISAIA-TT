@@ -2,7 +2,7 @@
 import json
 import random
 
-from tirage import choisir as tirer
+from src.tirage import choisir as tirer
 
 
 def charger_instance(chemin):
