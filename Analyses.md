@@ -1,6 +1,6 @@
-Analyse des expériences
+# Analyse des expériences
 
-->cours_3
+## `cours_3`
 
 L'instance contient :
 
@@ -10,7 +10,7 @@ L'instance contient :
 | B | 3 | 5 |
 | C | 3 | 5 |
 
-Avec K = 6 et V = 10 :
+Avec `K = 6` et `V = 10` :
 
 - `{A,B}` : poids 7, valeur 12, invalide ;
 - `{A}` : poids 4, valeur 7, cible non atteinte ;
@@ -63,7 +63,7 @@ Les densités brutes sont :
 
 Pour `u = 0,60`, le cumul dépasse 0,60 après B : l'objet choisi est donc **B**.
 
-`compromis_10`
+## `compromis_10`
 
 L'instance reprend A, B, C et ajoute sept objets `(3,1)`. Avec `K = 6` et
 `V = 10`, le premier choix est déterminant :
