@@ -5,7 +5,7 @@ Si un membre n'a utilisé aucun outil d'IA, il écrit « Aucun usage d'IA » dan
 
 | Membre | Outil | Usage | Principales invites | Repris / modifié / rejeté |
 |---|---|---|---|---|
-| Mizah | Claude (Anthropic) | Explication de l'énoncé et du partage des rôles ; aide pour écrire `src/courbe.py` (agrégation des CSV et tracé) ; aide pour Git (branche, commit, push, Pull Request) ; rédaction d'une première version du `README.md` ; calcul de valeurs théoriques de compromis_10 pour contrôler les mesures | « explique-moi l'énoncé et guide-moi étape par étape » ; « donne-moi le code pour faire la courbe avec ces CSV » ; « comment compléter README.md » | **Repris** : `courbe.py`, lancé sur les CSV de Tiavina (résultat contrôlé : 503/900 à T = 0,15) ; la structure du README ; les valeurs théoriques, qui concordent avec les mesures à moins de 1 point. **À compléter par Mizah** : ce qui a été modifié ou rejeté (par exemple : un `experiences.py` proposé par Claude n'a pas été utilisé, les CSV venant de la branche de Tiavina).
+| Mizah | Claude (Anthropic) | Explication de l'énoncé et du partage des rôles ; aide pour écrire `src/courbe.py` (agrégation des CSV et tracé) ; aide pour Git (branche, commit, push, Pull Request) ; rédaction d'une première version du `README.md` ; calcul de valeurs théoriques de compromis_10 pour contrôler les mesures || **Repris** : `courbe.py`, lancé sur les CSV de Tiavina (résultat contrôlé : 503/900 à T = 0,15) ; la structure du README ; les valeurs théoriques, qui concordent avec les mesures à moins de 1 point. **À compléter par Mizah** : ce qui a été modifié ou rejeté (par exemple : un `experiences.py` proposé par Claude n'a pas été utilisé, les CSV venant de la branche de Tiavina).
 
 ## Règles du groupe
 
